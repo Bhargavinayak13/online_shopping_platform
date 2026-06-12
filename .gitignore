@@ -1,0 +1,13 @@
+# Backend
+shopease-backend/target/
+shopease-backend/.idea/
+shopease-backend/*.iml
+
+# Frontend
+shopease-frontend/node_modules/
+shopease-frontend/dist/
+shopease-frontend/.env
+
+# IDE
+.vscode/
+*.log
